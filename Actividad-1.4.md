@@ -62,7 +62,7 @@ Se fue probando desde 500 números de pasos hasta que el tipo de dato _long_ ace
 
 # Resultados
 
-![image](https://user-images.githubusercontent.com/75114333/198920605-081614b7-d3f0-46a0-96df-03e14f11bcf2.png)
+![image](https://user-images.githubusercontent.com/75114333/198920804-391a3c4d-07b5-436a-97ad-2ec5ab5e8596.png)     ![image](https://user-images.githubusercontent.com/75114333/198920605-081614b7-d3f0-46a0-96df-03e14f11bcf2.png)
 
 Como se puede observar en la gráfica y en la tabla en los primeros 5 threads el tiempo subió, pero conforme se fueron subiendo los threads se fue estabilizando el tiempo alrededor de los 3.9 y 4.1 segundos.
 
