@@ -1,5 +1,3 @@
-# Actividad 1.3
-
 # Introducción
 En los primeros años de las computadoras sólo se tenía un procesador, actualmente la mayoría de las computadoras tienen más de un núcleo para poder satisfacer las necesidades del usuario al realizar diversas tareas al mismo tiempo, esto se le llama paralelismo.
 
