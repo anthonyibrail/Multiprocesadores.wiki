@@ -58,6 +58,8 @@ void main()
 }
 ```
 
+![image](https://user-images.githubusercontent.com/75114333/198921099-de03c5fd-be10-4741-9c9a-3a13ab5e553b.png)
+
 Se fue probando desde 500 números de pasos hasta que el tipo de dato _long_ aceptó alrededor de 2,000,000,000 de pasos y fue alrededor de 8.3s con un thread con lo que se empezó a aumentar los threads para ir disminuyendo el tiempo.
 
 # Resultados
