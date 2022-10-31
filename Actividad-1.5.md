@@ -1,1 +1,107 @@
-# Actividad 1.5
+# Introducción
+Los hilos o threads, en los sistemas operativos, son una secuencia de ejecuciones de tareas encadenadas muy pequeñas. Con ello, permite realizar varias tareas a la vez ya que comparten recursos como el espacio de memoria, etc. 
+Dicho lo anterior, se va a recurrir a los hilos con diferente destino de uso de recursos, en un código se usará la RAM, en otro el Disco Duro y éstos dos se compararán con la caché para medir tiempos y ver cuál sería el más tardado. Al igual que se verá si algunas operaciones matemáticas son más tardadas que otras.
+
+# Desarrollo
+Se utilizará 6 threads y un número de pasos de 100000.
+Para el código de caché se obtuvo el siguiente tiempo:
+
+* Tomó: 0.012 segundos
+1) Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la cache
+* Tomó: 0.014 segundos
+* Diferencia de: 0.002 segundos
+* Nota: Aquí se utilizó 1 thread
+
+2) Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la cache
+* Tomó: 0.014 segundos
+* Comparación: 0.002 segundos
+3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+
+Para esta sección se utilizó el código que utiliza la lecto-escritura para comparar los tiempos de diferentes operaciones matemáticas que se pueden ver en la siguiente tabla:
+
+```C
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 6
+
+   FILE *fptr;
+   FILE *fptr1;
+   FILE *fptr2;
+   FILE *fptr3;
+   FILE *fptr4;
+   FILE *fptr5;
+void iteracion(int N,FILE *x);
+
+int main()
+{  omp_set_num_threads(NUM_THREADS);
+
+   fptr=fopen("Euler_n_0.txt","w");
+   fptr1=fopen("Euler_n_1.txt","w");
+   fptr2=fopen("Euler_n_2.txt","w");
+   fptr3=fopen("Euler_n_3.txt","w");
+   fptr4=fopen("Euler_n_4.txt","w");
+   fptr5=fopen("Euler_n_5.txt","w");
+   
+   const double startTime = omp_get_wtime();
+
+   #pragma omp parallel
+{
+     #pragma omp sections
+    {
+       #pragma omp section
+         (void)iteracion(100000,fptr);//20//2000900
+       #pragma omp section
+         (void)iteracion(100000,fptr1);//200//2000400
+       #pragma omp section
+         (void)iteracion(100000,fptr2);//2000//2000700
+       #pragma omp section
+         (void)iteracion(100000,fptr3);//20000//2000800
+       #pragma omp section
+         (void)iteracion(100000,fptr4);//200000//2000500
+       #pragma omp section
+         (void)iteracion(100000,fptr5);//2000000//2000100
+   }
+}
+   const double endTime = omp_get_wtime();
+   printf("tomo (%lf) segundos\n", (endTime - startTime));
+
+   fclose(fptr);
+   fclose(fptr1);
+   fclose(fptr2);
+   fclose(fptr3);
+   fclose(fptr4);
+   fclose(fptr5);
+   return (0);}
+void iteracion(int N, FILE *x)
+{
+	  printf("Numero de pasos:%d Atendido por thread:%d\n", N,omp_get_thread_num());
+	  fprintf(x, "Datos que encuentra el metodo de Euler(variable ind.\t variable dep.\t numero de thread)\n");
+        double h,t,w,ab;
+        double w0=0.5,a=0,b=2;
+        int i;
+        w=w0;
+        fprintf(x, "%f\t %f\n", a, w);
+        for(i=0;i<N;i++){
+            h=(b-a)/N;
+            t=a+(h*i);
+            ab=t*t;
+            w=w+h*(1+sqrt(t-w)); /*Aquí se modifica la función matemática sustituyendo el sqrt por alguna otra*/
+            fprintf(x, "%f\t %f \t numero de thread:%d\n", t+h, w,omp_get_thread_num());
+        } 
+}
+```
+
+![image](https://user-images.githubusercontent.com/75114333/198921552-d1f28e32-3802-4bc2-803e-7a7d01f4e459.png)
+
+Tabla 1.  Operaciones matemáticas y sus tiempos de ejecución.
+
+![image](https://user-images.githubusercontent.com/75114333/198921856-216b9742-710b-4b0e-a25b-64578990934c.png)
+
+Gráfica 1. Operaciones matemáticas vs tiempo(s)
+
+# Resultados
+Como se puede observar, la operación matemática que tomó más tiempo en ejecutarse fue la raíz cuadrada, y los que menos tiempo se hicieron, y que sus tiempos fueron muy parecidos, son la potencia, el seno y el arcotangente. Aunque la suma usando los recursos de la memoria caché sigue siendo más rápido que las demás operaciones.
+
+# Conclusiones
+Con la obtención de los tiempos de cada sección, se puede observar que las operaciones en la que los recursos ocupa la memoria caché fueron más rápidos en comparación a la memoria RAM y al Disco Duro. Dado que la memoria caché se obtienen los datos de una manera más rápida dado a que están más cerca del procesador y porque son más pequeños en contraste a la RAM y Disco Duro que están más alejados del procesador y son más grandes que el caché.
