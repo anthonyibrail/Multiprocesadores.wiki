@@ -2,7 +2,7 @@
 Los hilos o threads son una característica que permite a una aplicación realizar varias tareas a la vez, por lo que es muy útil cuando se anda trabajando con diversas tareas y el procesamiento de ellas sea lo más rápido posible.
 
 # Desarrollo
-Usando el programa del área bajo la curva, se determinará el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura del procesador. Se mostrará una gráfica que permita observar cómo se determinó el resultado y la selección de número de threads en cada prueba.
+Usando el programa del área bajo la curva, se determinará el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura del procesador. Se mostrará una gráfica que permita observar cómo se determinó el resultado y la selección de número de threads en cada prueba. Para poder acceder a los threads se utiliza la librería de **OpenMP**, también se utilza ```#pragma omp parallel``` para la paralelización de la tarea mediante los threads obtenidos.
 
 Código en lenguaje C que realiza el área bajo la curva:
 ```C
