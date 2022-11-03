@@ -2,7 +2,7 @@
 En los primeros años de las computadoras sólo se tenía un procesador, actualmente la mayoría de las computadoras tienen más de un núcleo para poder satisfacer las necesidades del usuario al realizar diversas tareas al mismo tiempo, esto se le llama paralelismo.
 
 # Desarrollo
-Para saber cómo nuestra computadora personal trabaja con los procesadores, se ejecutará el código de muestra Fig. 1.1 con 3, 6, 9, 12, 15 y 18 threads. Para cada caso, se ejecutará el programa al menos 15 veces y se realizará una gráfica mostrando la forma en cada uno de los threads solicitados atiende el llamado de servicio. 
+Para saber cómo nuestra computadora personal trabaja con los procesadores, se ejecutará el código de muestra Fig. 1.1 con 3, 6, 9, 12, 15 y 18 threads. Para cada caso, se ejecutará el programa al menos 15 veces y se realizará una gráfica mostrando la forma en cada uno de los threads solicitados atiende el llamado de servicio. Para poder acceder a los threads se utiliza la librería de **OpenMP.**
 
 Código en lenguaje C para comprobar el llamado de servicio a los procesadores:
 
