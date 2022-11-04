@@ -279,7 +279,6 @@ void imageRed(char inputImageName[], char outputImageName[]){
 
 ![image](https://user-images.githubusercontent.com/75114333/199865474-1cc727ce-2f1f-4a0b-bbf1-b3b66f385a18.png)
 
-**Nota:** Las rotaciones ya no se pudieron lograr por lo que se utilizaría un editor para llevar a cabo esa tarea.
 # Resultados
 Las imágenes de muestra quedaron de la siguiente manera:
 
@@ -296,6 +295,13 @@ Las imágenes de muestra quedaron de la siguiente manera:
 Estos fueron algunos de los tiempos en que se tardaron en procesar las imágenes para el cambio de color a escala de grises, azul, verde y rojo:
 
 ![Tiempos](https://user-images.githubusercontent.com/75114333/199865340-89ce6f78-23f0-439b-a69f-6d3c71bc4313.jpg)
+
+Los tiempos más largos fueron de las imágenes 4 y 5 dado que superaban los 3,000 px tanto de ancho y de alto, la que más se tardó fue la última foto ya que se llevó alrededor de los 34 minutos y el archivo original pesaba 95.7Mb, después de que se procesara la foto llegó a pesar 287Mb. En la siguiente imagen se puede ver la prueba de ello:
+
+![image](https://user-images.githubusercontent.com/75114333/199866061-8bb5e1e9-1329-4281-adb7-a9fe15b91393.png)
+
+
+**Nota:** Las rotaciones ya no se pudieron lograr por lo que se utilizaría un editor para llevar a cabo esa tarea.
 
 # Conclusiones
 El procesamiento de imágenes es muy útil en el área del arte y entretenimiento, utilizar este tipo de métodos de paralelización disminuye el tiempo de ejecución de la tarea para la edición de las imágenes y esto puede reducir el tiempo de trabajo de los editores. Dicho lo anterior, se requiere conocer el tipo de formato que se utilizara de la imagen para tomar en cuenta cuánto será el tamaño del encabezado y de ahí en adelante el manejo de los pixeles para poder manipular las orientaciones y los tonos de color que se quieran editar.
