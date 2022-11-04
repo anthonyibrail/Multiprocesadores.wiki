@@ -291,6 +291,7 @@ Las imágenes de muestra quedaron de la siguiente manera:
 ![image](https://user-images.githubusercontent.com/75114333/199852331-8d32e7f7-aeaa-441d-bf7e-1b058a9b3fbe.png)
 
 ![image](https://user-images.githubusercontent.com/75114333/199865221-ffec4aef-047a-4554-aa86-a9e97f37544e.png)
+_Estas últimas imágenes no se pudieron subir al repositorio dado que excedían los 25Mb que deja subir GitHub._
 
 Estos fueron algunos de los tiempos en que se tardaron en procesar las imágenes para el cambio de color a escala de grises, azul, verde y rojo:
 
