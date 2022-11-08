@@ -5,7 +5,7 @@ Se utiliza el servicio de **Google Cloud** para crear una máquina virtual en la
 
 # Desarrollo
 ## 1. Crear una cuenta
-Entrar a la página [Crear cuenta](cloud.google.com) y dar click en **comenzar gratis**.
+Entrar a la página [cloud.google.com](cloud.google.com) y dar click en **comenzar gratis**.
 
 
 ## Actividad 1.3
