@@ -5,8 +5,19 @@ Se utiliza el servicio de **Google Cloud** para crear una máquina virtual en la
 
 # Desarrollo
 ## 1. Crear una cuenta
-Entrar a la página [cloud.google.com](https://cloud.google.com/) y dar click en **comenzar gratis**.
+Entrar a la página [cloud.google.com](https://cloud.google.com/) y dar click en **Comenzar sin costo**:
 
+![01](https://user-images.githubusercontent.com/75114333/200703683-45da8a13-876c-4301-8f5f-0a7d27d4924e.jpg)
+
+Se procede al llenado de datos:
+
+![02](https://user-images.githubusercontent.com/75114333/200703860-16344891-cab0-49ab-858d-43302b63ed06.jpg)
+
+![03](https://user-images.githubusercontent.com/75114333/200703868-f18eff76-01ef-42a3-9249-db15bb8373d0.jpg)
+
+![04](https://user-images.githubusercontent.com/75114333/200703873-19a7d0e1-ed27-4f65-98b6-d3e8677332fb.jpg)
+
+# RESULTADOS
 
 ## Actividad 1.3
 ## Actividad 1.4
