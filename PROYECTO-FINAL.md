@@ -55,6 +55,28 @@ En el Dashboard de Compute Engine se puede ver la Máquina Virtual creada con el
  
 ![11](https://user-images.githubusercontent.com/75114333/200705125-317f13a9-2730-4929-b119-4fb13f1fc953.jpg)
 
+Se abrirá en otra ventana la terminal de la Máquina Virtual.
+
+**NOTA: **Antes de instalar gcc se recomienda hacer una actualización con el comando ```sudo apt-get update```, también se recomienda instalar nano para poder modificar los códigos que se suban a la Máquina Virtual, esto se hace con el comando ```sudo apt-get install nano```. Una vez hecho esto se procede a instalar gcc con el siguiente comando ```sudo apt-get install gcc``` y luego se teclea Y como se ve en la siguiente imagen: 
+
+![12](https://user-images.githubusercontent.com/75114333/201400150-0bc40366-d26a-408b-9b8e-38dc7240a73d.jpg)
+
+Una vez realizadas las previas instalaciones se procede a subir el archivo como se ve en la siguiente imagen: 
+
+![14](https://user-images.githubusercontent.com/75114333/201402044-c840167b-68e5-436a-bae8-b957bf555dcc.jpg)
+
+Una vez que se subió se ve una notificación de que se subió el archivo correctamente
+
+![15](https://user-images.githubusercontent.com/75114333/201400305-e883f1be-9a68-4f97-8bd0-0316c74cefbe.jpg)
+
+Para corroborar que se subió el archivo se puede ejecutar ```ls``` y se ve la lista de archivos, una vez que confirma que está el archivo procedemos a ejecutar el código que se subió, en este caso se compila con el comando ```gcc -o act1_3 -fopenmp act1_3.c``` y para ejecutar es con el comando ```./act1_3```, el ejemplo se puede ver en la siguiente imagen: 
+
+![16](https://user-images.githubusercontent.com/75114333/201411361-75eeafb3-1b84-4c10-bc77-808b1c0877b0.jpg)
+
+Si se requiere modificar el código se utiliza nano, para ello se ejecuta el siguiente comando con el nombre del archivo que se quiere modificar ```nano act1_3```, en este caso se cambió el número de hilos como se puede ver a continuación: 
+
+![17](https://user-images.githubusercontent.com/75114333/201412265-ffea9a92-9907-41b8-bd98-126a5ed3e51a.jpg)
+
 ***
 
 
