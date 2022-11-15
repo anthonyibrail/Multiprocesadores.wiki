@@ -87,19 +87,32 @@ Como se puede ver, ahora se visualizan 6 hilos cuando se ejecuta el código. Est
 ***
 
 # RESULTADOS
-A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Mi PC vs Máquina Virtual. Para ello se hará una breve comparación de las características de ambas máquinas.
+A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Máquina Virtual vs Mi PC. Para ello se hará una breve comparación de las características de ambas máquinas.
 
-| Características | Mi PC | Máquina Virtual |
+| Características | Máquina Virtual | Mi PC |
 | ------------- | ------------- | ------------- |
-| Sistema Operativo | Windows 11 Home | Linux: Ubuntu 18.04 LTS |
-| Procesador | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz | Intel(R) Xeon(R) CPU @ 2.20GHz |
-| Núcleos | 8 | 2 |
-| Memoria RAM | 8.00 Gb | 4.00 Gb |
-| Almacenamiento | 1 Tb | 10 Gb |
+| Sistema Operativo | Linux: Ubuntu 18.04 LTS |Windows 11 Home |
+| Procesador | Intel(R) Xeon(R) CPU @ 2.20GHz |Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz |
+| Núcleos | 2 | 8 |
+| Memoria RAM | 4.00 Gb | 8.00 Gb |
+| Almacenamiento | 10 Gb | 1 Tb |
 
 Los códigos para las siguientes actividades se encuentran en el siguiente link: [Haz click aquí](https://github.com/anthonyibrail/Multiprocesadores)
 
 ## Actividad 1.3
+
+![image](https://user-images.githubusercontent.com/75114333/201821714-5f1a5fdd-b7eb-4480-9bf4-208bb1630d76.png)
+
+![image](https://user-images.githubusercontent.com/75114333/201821733-096824d2-77bb-4c67-905d-965db25d39a7.png)
+
+![image](https://user-images.githubusercontent.com/75114333/201821762-f752acf3-8bc4-4d60-845d-9257b4f586da.png)
+
+![image](https://user-images.githubusercontent.com/75114333/201821792-0863e78c-c889-43d6-86e3-847d6f99262f.png)
+
+![image](https://user-images.githubusercontent.com/75114333/201821813-4f6fc511-e724-4a2f-a7db-ba31144f4e23.png)
+
+![image](https://user-images.githubusercontent.com/75114333/201821837-6dc43508-21f2-46ac-be0e-8d06b066f51e.png)
+
 ## Actividad 1.4
 ## Actividad 1.5
 ## Actividad 2.1
