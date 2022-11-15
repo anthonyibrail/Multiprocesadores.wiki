@@ -183,17 +183,19 @@ Para el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/A
 | -- | :--: | :--: |
 | Tiempo (segundos) Caché | 0.001126 | 0.002 |
 
-1) Velocidad de lecto-escritura de la memoria RAM ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_R.c)) de su equipo mediante threads en comparación con la caché: 
+**1) Velocidad de lecto-escritura de la memoria RAM ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_R.c)) de su equipo mediante threads en comparación con la caché:**
+
 | Concepto | Máquina Virtual | Mi PC |
-| -- | :--: | :--: |
+| -------- | :-------------: | :---: |
 | Tiempo (segundos) RAM | 0.007472 | 0.012 |
 
-2) Velocidad de lecto-escritura del disco duro ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c)) de su equipo mediante threads en comparación con la caché:
+**2) Velocidad de lecto-escritura del disco duro ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c)) de su equipo mediante threads en comparación con la caché:**
+
 | Concepto | Máquina Virtual | Mi PC |
-| -- | :--: | :--: |
+| -------- | :-------------: | :---: |
 | Tiempo (segundos) Disco duro | 0.318341 | 0.33 |
 
-3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+**3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma:**
 
 Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c) que utiliza la lecto-escritura para comparar los tiempos de diferentes operaciones matemáticas que se pueden ver en la siguiente tabla.
 
@@ -209,7 +211,7 @@ Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Mul
 |Arcotangente | 0.31440s | 0.316s |
 |Raíz Cuadrada | 0.220334s | 0.325s |
 
-![image](https://user-images.githubusercontent.com/75114333/202033373-cfea8d31-ad13-47b3-8a29-7cd3d46f14cd.png)
+![image](https://user-images.githubusercontent.com/75114333/202033947-ec4e50a2-f202-43ab-b665-98ffbfd6eb39.png)
 
 Como se puede observar con en la tabla junto a la gráfica, la Máquina Virtual tuvo un mejor rendimiento que Mi PC y esto puede variar ya sea por la compilación del Sistema Operativo que puede ser lo más probable dado que Mi PC tiene mejores prestaciones en cuanto a procesador, núcleos y RAM.
 
