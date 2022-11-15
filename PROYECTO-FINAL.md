@@ -87,7 +87,7 @@ Como se puede ver, ahora se visualizan 6 hilos cuando se ejecuta el código. Est
 ***
 
 # RESULTADOS
-A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Máquina Virtual vs Mi PC. Para ello se hará una breve comparación de las características de ambas máquinas.
+A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Máquina Virtual vs Mi PC. Para ello se hará una breve comparación de las características de ambas máquinas:
 
 | Características | Máquina Virtual | Mi PC |
 | ------------- | ------------- | ------------- |
@@ -100,20 +100,70 @@ A continuación, se hará la comparativa de los resultados de los códigos ejecu
 Los códigos para las siguientes actividades se encuentran en el siguiente link: [Haz click aquí](https://github.com/anthonyibrail/Multiprocesadores)
 
 ## Actividad 1.3
+En esta Actividad se compararán cómo trabajan ambas máquinas con los procesadores, se ejecutará el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.3/act1_3.c) con 3, 6, 9, 12, 15 y 18 threads. Para cada caso, se ejecutará el programa al menos 15 veces y se realizará una gráfica mostrando la forma en cada uno de los threads solicitados atiende el llamado de servicio. Para poder acceder a los threads se utiliza la librería de **OpenMP**.
+
+Para mayor información de lo que trata la actividad puedas dar click [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-1.3).
+
+Comportamiento de ambas máquinas con **3 threads**:
 
 ![image](https://user-images.githubusercontent.com/75114333/201821714-5f1a5fdd-b7eb-4480-9bf4-208bb1630d76.png)
 
+Comportamiento de ambas máquinas con **6 threads**: 
+
 ![image](https://user-images.githubusercontent.com/75114333/201821733-096824d2-77bb-4c67-905d-965db25d39a7.png)
+
+Comportamiento de ambas máquinas con **9 threads**: 
 
 ![image](https://user-images.githubusercontent.com/75114333/201821762-f752acf3-8bc4-4d60-845d-9257b4f586da.png)
 
+Comportamiento de ambas máquinas con **12 threads**: 
+
 ![image](https://user-images.githubusercontent.com/75114333/201821792-0863e78c-c889-43d6-86e3-847d6f99262f.png)
+
+Comportamiento de ambas máquinas con **15 threads**: 
 
 ![image](https://user-images.githubusercontent.com/75114333/201821813-4f6fc511-e724-4a2f-a7db-ba31144f4e23.png)
 
+Comportamiento de ambas máquinas con **18 threads**: 
+
 ![image](https://user-images.githubusercontent.com/75114333/201821837-6dc43508-21f2-46ac-be0e-8d06b066f51e.png)
 
+Cómo se puede observar en las gráficas, la Máquina virtual tiende a llamar los primeros 3 threads (0, 1 y 2) para la iniciación de la paralelización mientras que en Mi PC en la mayoría de las ejecuciones también empezaba con los primeros 3 threads pero por lo menos en 1 o 2 ejecuciones de 15 empezaba por un thread de los últimos o de en medio. Esta variación de las llamadas de los threads puede influir el Sistema Operativo, es decir, el más organizado o más consistente es el Sistema Operativo de Linux mientras que Windows llega a tomar un hilo aleatorio alto en algunas veces.
+
 ## Actividad 1.4
+Usando el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.4/act1_4.c) del área bajo la curva, se determinará el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura del procesador. Se mostrará una tabla y gráfica que permita observar cómo se determinó el resultado y la selección de número de threads en cada prueba. Para poder acceder a los threads se utiliza la librería de **OpenMP**, también se utilza ```#pragma omp parallel``` para la paralelización de la tarea mediante los threads obtenidos.
+
+Para mayor información de lo que trata la actividad puedas dar click [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-1.4).
+
+![image](https://user-images.githubusercontent.com/75114333/198921099-de03c5fd-be10-4741-9c9a-3a13ab5e553b.png)
+
+Se fue probando desde 500 números de pasos hasta que el tipo de dato long aceptó alrededor de 2,000,000,000 de pasos y fue alrededor de 8.3s con un thread con lo que se empezó a aumentar los threads para ir disminuyendo el tiempo.
+
+| Threads | Tiempo (s) Máquina Virtual | Tiempo (s) Mi PC |
+| :----: | :------------------------: | :--------------: |
+| 1 | 32.29 | 8.32 |
+| 2 | 25.72 | 21.24 |
+| 3 | 24.32 | 21.04 |
+| 4 | 26.22 | 22.29 |
+| 5 | 26.46 | 19.84 |
+| 10 | 18.26 | 16.77 |
+| 20 | 19.07 | 10.96 |
+| 50 | 16.77 | 6.34 |
+| 75 | 16.39 | 5.47 |
+| 100 | 16.57 | 5.1 |
+| 125 | 16.44 | 4.64 |
+| 150 | 16.52 | 4.81 |
+| 175 | 16.63 | 4.09 |
+| 200 | 16.45 | 4.54 |
+| 225 | 16.6 | 4.23 |
+| 250 | 16.64 | 4.25 |
+| 275 | 16.46 | 3.93 |
+| 300 | 16.58 | 4.1 | 
+
+![image](https://user-images.githubusercontent.com/75114333/201829072-e7094cc4-d4b6-4798-b90d-078b188efcd8.png)
+
+Como se puede ver en la tabla e imagen, con pocos threads fue subiendo el tiempo pero se fue reduciendo y estabilizando el tiempo entre los 3.9 y 4.1 segundos cuando los threads eran entre los 275 y 300 por lo que trabajar entre este rango de hilos serían buenos para trabajar con Mi PC mientras que en la Máquina Virtual se puede ver casi el mismo comportamiento con Mi PC pero con mayor cantidad de tiempo, tomando en cuenta los datos se puede ver que sería bueno trabajar con 75 threads con la Máquina Virtual. Esta variación de tiempo con diferentes hilos puede ser por la velocidad del procesador o la cantidad de memoria RAM, es decir, en este caso es más rápido Mi PC en comparación de la Máquina Virtual.
+
 ## Actividad 1.5
 ## Actividad 2.1
 ## Actividad 2.2
