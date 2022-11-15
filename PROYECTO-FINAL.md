@@ -139,7 +139,7 @@ Para mayor información de lo que trata la actividad puedas dar click [aquí](ht
 
 Se fue probando desde 500 números de pasos hasta que el tipo de dato long aceptó alrededor de 2,000,000,000 de pasos y fue alrededor de 8.3s con un thread con lo que se empezó a aumentar los threads para ir disminuyendo el tiempo.
 
-| Threads | Tiempo (s) Máquina Virtual | Tiempo (s) Mi PC |
+| Threads | Tiempo (segundos) Máquina Virtual | Tiempo (segundos) Mi PC |
 | :----: | :------------------------: | :--------------: |
 | 1 | 32.29 | 8.32 |
 | 2 | 25.72 | 21.24 |
@@ -165,5 +165,53 @@ Se fue probando desde 500 números de pasos hasta que el tipo de dato long acept
 Como se puede ver en la tabla e imagen, con pocos threads fue subiendo el tiempo pero se fue reduciendo y estabilizando el tiempo entre los 3.9 y 4.1 segundos cuando los threads eran entre los 275 y 300 por lo que trabajar entre este rango de hilos serían buenos para trabajar con Mi PC mientras que en la Máquina Virtual se puede ver casi el mismo comportamiento con Mi PC pero con mayor cantidad de tiempo, tomando en cuenta los datos se puede ver que sería bueno trabajar con 75 threads con la Máquina Virtual. Esta variación de tiempo con diferentes hilos puede ser por la velocidad del procesador o la cantidad de memoria RAM, es decir, en este caso es más rápido Mi PC en comparación de la Máquina Virtual.
 
 ## Actividad 1.5
+Los hilos o threads, en los sistemas operativos, son una secuencia de ejecuciones de tareas encadenadas muy pequeñas. Con ello, permite realizar varias tareas a la vez ya que comparten recursos como el espacio de memoria, etc.
+
+Dicho lo anterior, se va a recurrir a los hilos con diferente destino de uso de recursos, en un código se usará la RAM, en otro el Disco Duro y éstos dos se compararán con la caché para medir tiempos y ver cuál sería el más tardado. Al igual que se verá si algunas operaciones matemáticas son más tardadas que otras.
+
+Para mayor información de lo que trata la actividad puedas dar click [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-1.5).
+
+Se utilizará 6 threads y un número de pasos de 100000 utilizando los siguientes [códigos](https://github.com/anthonyibrail/Multiprocesadores/tree/main/Act%201.5):
+
+| Concepto | Máquina Virtual | Mi PC |
+| -- | :--: | :--: |
+| Threads | 6 | 6 |
+| No. de pasos | 100000 | 100000 |
+
+Para el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_C.c) de caché se obtuvo el siguiente tiempo:
+| Concepto | Máquina Virtual | Mi PC |
+| -- | :--: | :--: |
+| Tiempo (segundos) Caché | 0.001126 | 0.002 |
+
+1) Velocidad de lecto-escritura de la memoria RAM ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_R.c)) de su equipo mediante threads en comparación con la caché: 
+| Concepto | Máquina Virtual | Mi PC |
+| -- | :--: | :--: |
+| Tiempo (segundos) RAM | 0.007472 | 0.012 |
+
+2) Velocidad de lecto-escritura del disco duro ([código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c)) de su equipo mediante threads en comparación con la caché:
+| Concepto | Máquina Virtual | Mi PC |
+| -- | :--: | :--: |
+| Tiempo (segundos) Disco duro | 0.318341 | 0.33 |
+
+3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+
+Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c) que utiliza la lecto-escritura para comparar los tiempos de diferentes operaciones matemáticas que se pueden ver en la siguiente tabla.
+
+|Función matemática | Máquina Virtual | Mi PC |
+| -- | :--: | :--: |
+|Potencia^2 | 0.318341s | 0.330s |
+|Exponencial | 0.309918s | 0.331s |
+|Seno | 0.312136s | 0.315s |
+|Coseno | 0.312169s | 0.327s |
+|Tangente | 0.317564s | 0.325s |
+|Arcoseno | 0.312642s | 0.321s |
+|Arcocoseno | 0.232288s | 0.331s |
+|Arcotangente | 0.31440s | 0.316s |
+|Raíz Cuadrada | 0.220334s | 0.325s |
+
+![image](https://user-images.githubusercontent.com/75114333/202033373-cfea8d31-ad13-47b3-8a29-7cd3d46f14cd.png)
+
+Como se puede observar con en la tabla junto a la gráfica, la Máquina Virtual tuvo un mejor rendimiento que Mi PC y esto puede variar ya sea por la compilación del Sistema Operativo que puede ser lo más probable dado que Mi PC tiene mejores prestaciones en cuanto a procesador, núcleos y RAM.
+
 ## Actividad 2.1
 ## Actividad 2.2
