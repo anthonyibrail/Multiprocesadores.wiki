@@ -57,7 +57,7 @@ En el Dashboard de Compute Engine se puede ver la Máquina Virtual creada con el
 
 Se abrirá en otra ventana la terminal de la Máquina Virtual.
 
-**NOTA: **Antes de instalar gcc se recomienda hacer una actualización con el comando ```sudo apt-get update```, también se recomienda instalar nano para poder modificar los códigos que se suban a la Máquina Virtual, esto se hace con el comando ```sudo apt-get install nano```. Una vez hecho esto se procede a instalar gcc con el siguiente comando ```sudo apt-get install gcc``` y luego se teclea Y como se ve en la siguiente imagen: 
+**NOTA:** Antes de instalar gcc se recomienda hacer una actualización con el comando ```sudo apt-get update```, también se recomienda instalar nano para poder modificar los códigos que se suban a la Máquina Virtual, esto se hace con el comando ```sudo apt-get install nano```. Una vez hecho esto se procede a instalar gcc con el siguiente comando ```sudo apt-get install gcc``` y luego se teclea Y como se ve en la siguiente imagen: 
 
 ![12](https://user-images.githubusercontent.com/75114333/201400150-0bc40366-d26a-408b-9b8e-38dc7240a73d.jpg)
 
@@ -77,11 +77,27 @@ Si se requiere modificar el código se utiliza nano, para ello se ejecuta el sig
 
 ![17](https://user-images.githubusercontent.com/75114333/201412265-ffea9a92-9907-41b8-bd98-126a5ed3e51a.jpg)
 
+Una vez que se efectuaron los cambios se teclea ```Ctrl + X```, luego ```Y``` para confirmar los cambios y por último ```Enter``` para confirmar que se guarde el archivo con el mismo nombre. Se vuelve a compilar y ejecutar para ver si se guardaron los cambios, ejemplo en la siguiente imagen: 
+
+ 
+![18](https://user-images.githubusercontent.com/75114333/201812465-24b5feed-f106-4c09-a793-f4462469a09f.jpg)
+
+Como se puede ver, ahora se visualizan 6 hilos cuando se ejecuta el código. Este proceso de modificar el código se repite para las siguientes actividades.
+
 ***
 
-
-
 # RESULTADOS
+A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Mi PC vs Máquina Virtual. Para ello se hará una breve comparación de las características de ambas máquinas.
+
+| Características | Mi PC | Máquina Virtual |
+| ------------- | ------------- | ------------- |
+| Sistema Operativo | Windows 11 Home | Linux: Ubuntu 18.04 LTS |
+| Procesador | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz | Intel(R) Xeon(R) CPU @ 2.20GHz |
+| Núcleos | 8 | 2 |
+| Memoria RAM | 8.00 Gb | 4.00 Gb |
+| Almacenamiento | 1 Tb | 10 Gb |
+
+Los códigos para las siguientes actividades se encuentran en el siguiente link: [Haz click aquí](https://github.com/anthonyibrail/Multiprocesadores)
 
 ## Actividad 1.3
 ## Actividad 1.4
