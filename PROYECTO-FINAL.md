@@ -208,7 +208,7 @@ Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Mul
 |Tangente | 0.317564s | 0.325s |
 |Arcoseno | 0.312642s | 0.321s |
 |Arcocoseno | 0.232288s | 0.331s |
-|Arcotangente | 0.31440s | 0.316s |
+|Arcotangente | 0.314400s | 0.316s |
 |Raíz Cuadrada | 0.220334s | 0.325s |
 
 ![image](https://user-images.githubusercontent.com/75114333/202033947-ec4e50a2-f202-43ab-b665-98ffbfd6eb39.png)
