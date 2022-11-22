@@ -216,4 +216,62 @@ Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Mul
 Como se puede observar con en la tabla junto a la gráfica, la Máquina Virtual tuvo un mejor rendimiento que Mi PC y esto puede variar ya sea por la compilación del Sistema Operativo que puede ser lo más probable dado que Mi PC tiene mejores prestaciones en cuanto a procesador, núcleos y RAM.
 
 ## Actividad 2.1
+Usando  los siguientes [códigos e imágenes](https://github.com/anthonyibrail/Multiprocesadores/tree/main/Act%202.1), se procesarán dichas imágenes en formato ```.bmp``` para cambiar su color a escala de grises, rojo, azul y verde con formatos de pixelaje pequeños y grandes. Se utiliza la librería de **OpenMP**, también se utiliza ```#pragma omp parallel``` y ```#pragma omp sections``` para la paralelización de la tarea.
+
+
+Para mayor información de lo que trata la actividad puedas dar click [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-2.1).
+
+Los tiempos de ejecución para ambas máquinas son los siguientes:
+
+| Imagen | Tamaño | Color | Máquina Virtual | Mi PC |
+| ------ | ------ | ----- | --------------- | ----- |
+| 1.bpm | 640x640 | Gris | 3.177158 | 32.141 |
+| 1.bpm | 640x640 | Azul | 3.17766 | 32.387 |
+| 1.bpm | 640x640 | Verde | 3.137564 | 32.412 |
+| 1.bpm | 640x640 | Rojo | 3.150919 | 32.228 |
+| 2.bpm | 1080x624 | Gris | 5.237860 | 37.096 |
+| 2.bpm | 1080x624 | Azul | 5.234367 | 36.439 |
+| 2.bpm | 1080x624 | Verde | 5.245602 | 36.612 |
+| 2.bpm | 1080x624 | Rojo | 5.234277 | 37.115 |
+| 3.bpm | 1920x1440 | Gris | 21.632123 | 173.611 |
+| 3.bpm | 1920x1440 | Azul | 21.625113 | 175.093 |
+| 3.bpm | 1920x1440 | Verde | 21.508829 | 173.014 |
+| 3.bpm | 1920x1440 | Rojo | 21.560056 | 172.607 |
+| 4.bpm | 3000x2076 | Gris | 74.504184 | 334.454 |
+| 4.bpm | 3000x2076 | Azul | 74.521745 | 340.235 |
+| 4.bpm | 3000x2076 | Verde | 98.732761 | 336.042 |
+| 4.bpm | 3000x2076 | Rojo | 98.714229 | 332.102 |
+| 5.bpm | 7087x4724 | Gris | 437.216303 | 2022.793 |
+| 5.bpm | 7087x4724 | Azul | 430.45848 | 2064.259 |
+| 5.bpm | 7087x4724 | Verde | 550.223827 | 2036.827 |
+| 5.bpm | 7087x4724 | Rojo | 551.509813 | 2064.931 |
+
+![image](https://user-images.githubusercontent.com/75114333/203181546-7f0682e3-57b6-429e-8867-6a98a48c3dad.png)
+
+Los tiempos más largos fueron de las imágenes 4 y 5 dado que superaban los 3,000 px tanto de ancho y de alto, la que más se tardó fue la última foto ya que se llevó alrededor de los 34 minutos y el archivo original pesaba 95.7Mb, después de que se procesara la foto llegó a pesar 287Mb. En la siguiente imagen se puede ver la prueba de ello:
+
+![image](https://user-images.githubusercontent.com/75114333/199866061-8bb5e1e9-1329-4281-adb7-a9fe15b91393.png)
+
+Lo anterior fue en Mi PC, pero para la Máquina Virtual primero visualizaremos si se produjeron dichas imágenes, para ello en la terminal se ejecuta el siguiente comando ```ls``` para ver qué archivos se encuentran:
+
+![image](https://user-images.githubusercontent.com/75114333/203182034-c7512df4-7c17-4e8d-9ee2-047ef540bab6.png)
+
+Ya que se corroboró que las imágenes se crearon se procede a la descarga de archivos y se guarda en la carpeta de su conveniencia, para ello se le da click a ```DESCARGAR ARCHIVO``` que se encuentra aun lado de SUBIR ARCHIVO como se vio en la sección de primeros pasos de esta Wiki.
+
+![image](https://user-images.githubusercontent.com/75114333/203182267-8839030e-b035-4de6-8b43-abf08c31fcc6.png)
+
+Una vez que le demos click nos pide la ruta del archivo, en este caso como se encuentra en la raíz basta con colocar el nombre del archivo y dar click en Descargar:
+
+![image](https://user-images.githubusercontent.com/75114333/203184014-65bd140f-e2c2-4b5e-85ab-89aac6a27049.png)
+
+Te notificará cuando el archivo se haya descargado y primeramente se colocará en la carpeta de Descargas, de ahí en adelante puedes colocar el archivo donde desees:
+
+![image](https://user-images.githubusercontent.com/75114333/203184386-9c5145ea-849e-4f9c-b225-1a5df80b0d73.png)
+
+Se aconseja ir descargando un archivo en un archivo dado que da problemas de seguridad por descargar varios archivos al mismo tiempo, una vez descargados los archivos se puede ver que crearon las imágenes BMP de manera satisfactoria:
+
+![image](https://user-images.githubusercontent.com/75114333/203209470-1ffb6f53-8a0a-467d-8a61-67280ef88334.png)
+
+Como se puede observar en la tabla y gráfica previas el procesamiento de imágenes se ejecuta de manera más rápida en la Máquina Virtual y se nota un aumento de tiempo en ambas máquinas a partir de la imagen 3 que aumenta considerablemente su tamaño pero en la Máquina Virtual es ligero el cambio mientras que en Mi PC aumenta demasiado al igual que en la imagen 4 y 5. Una vez más la Máquina Virtual ejecutó de manera más rápido el código en comparación a Mi PC, y como se mencionó en la actividad anterior puede ser por el sistema operativo y cómo compila de código C a lenguaje máquina.
+
 ## Actividad 2.2
