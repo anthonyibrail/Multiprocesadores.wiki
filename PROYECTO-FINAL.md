@@ -329,3 +329,5 @@ En esta ocasión Mi PC fue más rápida para procesar las imágenes para aplicar
 
 # CONCLUSIÓN
 Gracias a la librería de **OpenMP** se pueden optimizar los algoritmos o códigos que utilizamos diariamente y que no nos damos cuenta que no aprovechamos todos los recursos de nuestro equipo de cómputo hasta que tomamos en cuenta los tiempos de ejecución, con ello, al paralelizar las tareas se notaba la reducción de tiempo al aprovechar de una mejor manera los recursos. Para la reducción de los tiempos no solamente basta con paralelizar ya que también influye la velocidad del procesador, el sistema operativo, el número de núcleos, el tipo de disco de almacenamiento y la memoria RAM, que son las variables de cada equipo de cómputo como se pudo observar. 
+
+***
