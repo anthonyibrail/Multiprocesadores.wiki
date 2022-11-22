@@ -322,3 +322,8 @@ Los GIFS creados son los siguientes:
 ![5](https://user-images.githubusercontent.com/75114333/199834659-7d150620-8ee9-4ad4-b0a0-432acd953b20.gif)
 
 En esta ocasión Mi PC fue más rápida para procesar las imágenes para aplicar el desenfoque, esta vez puede que haya influido la memoria RAM y los núcleos para la creación de más imágenes, dado que en la actividad anterior eran 4 imágenes creadas por cada BMP, en este caso fueron 19 y por ello puede por las mejoras en comparación a la Máquina Virtual haya sido más rápido Mi PC.
+
+***
+
+# CONCLUSIÓN
+Gracias a la librería de **OpenMP** se pueden optimizar los algoritmos o códigos que utilizamos diariamente y que no nos damos cuenta que no aprovechamos todos los recursos de nuestro equipo de cómputo hasta que tomamos en cuenta los tiempos de ejecución, con ello, al paralelizar las tareas se notaba la reducción de tiempo al aprovechar de una mejor manera los recursos. Para la reducción de los tiempos no solamente basta con paralelizar ya que también influye la velocidad del procesador, el sistema operativo, el número de núcleos, el tipo de disco de almacenamiento y la memoria RAM, que son las variables de cada equipo de cómputo como se pudo observar. 
