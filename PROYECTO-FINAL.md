@@ -224,7 +224,7 @@ Para mayor información de lo que trata la actividad puedas dar click [aquí](ht
 Los tiempos de ejecución para ambas máquinas son los siguientes:
 
 | Imagen | Tamaño | Color | Máquina Virtual | Mi PC |
-| ------ | ------ | ----- | --------------- | ----- |
+| ------ | :------: | ----- | :---------------: | :-----: |
 | 1.bpm | 640x640 | Gris | 3.177158 | 32.141 |
 | 1.bpm | 640x640 | Azul | 3.17766 | 32.387 |
 | 1.bpm | 640x640 | Verde | 3.137564 | 32.412 |
@@ -275,3 +275,30 @@ Se aconseja ir descargando un archivo en un archivo dado que da problemas de seg
 Como se puede observar en la tabla y gráfica previas el procesamiento de imágenes se ejecuta de manera más rápida en la Máquina Virtual y se nota un aumento de tiempo en ambas máquinas a partir de la imagen 3 que aumenta considerablemente su tamaño pero en la Máquina Virtual es ligero el cambio mientras que en Mi PC aumenta demasiado al igual que en la imagen 4 y 5. Una vez más la Máquina Virtual ejecutó de manera más rápido el código en comparación a Mi PC, y como se mencionó en la actividad anterior puede ser por el sistema operativo y cómo compila de código C a lenguaje máquina.
 
 ## Actividad 2.2
+Finalmente, en esta actividad se realizará el proceso de la imagen bmp a escala de grises aplicando gradualmente un desenfoque y también se volteará la imagen aplicando el mismo efecto para llevar a cabo un GIF. 
+
+Dicho lo anterior, primero se quitarán las fotos que estaban precargadas de la Actividad 2.1 para volver a cargar las fotos para esta Actividad 2.2, para eliminar archivos ejecutamos el siguiente comando ```rm fileName``` y confirmamos al ver la lista con ```ls```, también se aprovecha para subir el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%202.2/act2_2.c) de dicha Actividad, como se puede ver en la siguiente imagen:
+
+![image](https://user-images.githubusercontent.com/75114333/203222402-d588ef57-a934-4572-9ac2-c4b9bd1c600b.png)
+
+Para mayor información de lo que trata la actividad puedas dar click [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-2.2).
+
+Los tiempos son los siguientes:
+
+| Imagen | Máquina Virtual | Mi PC |
+| ------ | :---------------: | :-----: |
+| 1.bpm | 18.937520 | 4.787 |
+| 2.bpm | 14.593880 | 3.714 |
+| 3.bpm | 7.922069 | 2.152 |
+| 4.bpm | 27.655816 | 7.031 |
+| 5.bpm | 19.853129 | 5.108 |
+
+![image](https://user-images.githubusercontent.com/75114333/203225946-7a6f8d51-793b-4c66-999c-c3b8376d3f78.png)
+
+Para corroborar que se crearon las imágenes se vuelve a ejecutar ```ls``` para ver la lista:
+
+![image](https://user-images.githubusercontent.com/75114333/203224652-49364f35-f828-4492-a633-ddea11fb3e85.png)
+
+Los GIFS creados se pueden ver [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-2.2#gifs).
+
+En esta ocasión Mi PC fue más rápida para procesar las imágenes para aplicar el desenfoque, esta vez puede que haya influido la memoria RAM y los núcleos para la creación de más imágenes, dado que en la actividad anterior eran 4 imágenes creadas por cada BMP, en este caso fueron 19 y por ello puede por las mejoras en comparación a la Máquina Virtual haya sido más rápido Mi PC.
