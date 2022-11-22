@@ -89,13 +89,15 @@ Como se puede ver, ahora se visualizan 6 hilos cuando se ejecuta el código. Est
 # RESULTADOS
 A continuación, se hará la comparativa de los resultados de los códigos ejecutados en Máquina Virtual vs Mi PC. Para ello se hará una breve comparación de las características de ambas máquinas:
 
-| Características | Máquina Virtual | Mi PC |
-| ------------- | ------------- | ------------- |
-| Sistema Operativo | Linux: Ubuntu 18.04 LTS |Windows 11 Home |
-| Procesador | Intel(R) Xeon(R) CPU @ 2.20GHz |Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz |
-| Núcleos | 2 | 8 |
-| Memoria RAM | 4.00 Gb | 8.00 Gb |
-| Almacenamiento | 10 Gb | 1 Tb |
+| Características | Máquina Virtual | Mi PC | Fer PC |
+| --------------- | --------------- | ----- | ------ |
+| Sistema Operativo | Linux: Ubuntu 18.04 LTS | Windows 11 Home | Windows 11 Home |
+| Procesador | Intel(R) Xeon(R) CPU @ 2.20GHz |Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz | AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx 2.30 GHz |
+| Núcleos | 2 | 8 | 4 |
+| Memoria RAM | 4.00 Gb | 8.00 Gb | 8.00 Gb |
+| Almacenamiento | 10 Gb | 1 Tb | 512 Gb |
+
+**Nota:** La comparación con Fer PC sólo se harán en las Actividades 1.4 y 1.5.
 
 Los códigos para las siguientes actividades se encuentran en el siguiente link: [Haz click aquí](https://github.com/anthonyibrail/Multiprocesadores)
 
@@ -139,30 +141,32 @@ Para mayor información de lo que trata la actividad puedas dar click [aquí](ht
 
 Se fue probando desde 500 números de pasos hasta que el tipo de dato long aceptó alrededor de 2,000,000,000 de pasos y fue alrededor de 8.3s con un thread con lo que se empezó a aumentar los threads para ir disminuyendo el tiempo.
 
-| Threads | Tiempo (segundos) Máquina Virtual | Tiempo (segundos) Mi PC |
-| :----: | :------------------------: | :--------------: |
+| Threads | Tiempo (segundos) Máquina Virtual | Tiempo (segundos) Mi PC | Tiempo (segundos) Fer PC | 
+| :-----: | :-------------------------------: | :---------------------: | :----------------------: |
 | 1 | 32.29 | 8.32 |
 | 2 | 25.72 | 21.24 |
 | 3 | 24.32 | 21.04 |
 | 4 | 26.22 | 22.29 |
 | 5 | 26.46 | 19.84 |
-| 10 | 18.26 | 16.77 |
-| 20 | 19.07 | 10.96 |
-| 50 | 16.77 | 6.34 |
-| 75 | 16.39 | 5.47 |
-| 100 | 16.57 | 5.1 |
-| 125 | 16.44 | 4.64 |
-| 150 | 16.52 | 4.81 |
-| 175 | 16.63 | 4.09 |
-| 200 | 16.45 | 4.54 |
+| 10 | 18.26 | 16.77 | 11.394 |
+|20 | 19.07 | 10.96 | 8.564 |
+| 50 | 16.77 | 6.34 | 5.337 |
+| 75 | 16.39 | 5.47 | 4.155 |
+| 100 | 16.57 | 5.1 | 4.014 |
+| 125 | 16.44 | 4.64 | 3.787 |
+| 150 | 16.52 | 4.81 | 3.944 |
+| 175 | 16.63 | 4.09 | 4.004 |
+| 200 | 16.45 | 4.54 | 4.167 |
 | 225 | 16.6 | 4.23 |
 | 250 | 16.64 | 4.25 |
 | 275 | 16.46 | 3.93 |
 | 300 | 16.58 | 4.1 | 
 
-![image](https://user-images.githubusercontent.com/75114333/201829072-e7094cc4-d4b6-4798-b90d-078b188efcd8.png)
+![image](https://user-images.githubusercontent.com/75114333/203232035-b178a679-2e82-409e-ab3b-f586551fcc5a.png)
 
-Como se puede ver en la tabla e imagen, con pocos threads fue subiendo el tiempo pero se fue reduciendo y estabilizando el tiempo entre los 3.9 y 4.1 segundos cuando los threads eran entre los 275 y 300 por lo que trabajar entre este rango de hilos serían buenos para trabajar con Mi PC mientras que en la Máquina Virtual se puede ver casi el mismo comportamiento con Mi PC pero con mayor cantidad de tiempo, tomando en cuenta los datos se puede ver que sería bueno trabajar con 75 threads con la Máquina Virtual. Esta variación de tiempo con diferentes hilos puede ser por la velocidad del procesador o la cantidad de memoria RAM, es decir, en este caso es más rápido Mi PC en comparación de la Máquina Virtual.
+**Nota:** Fer utilizó 2,500,000 números de pasos mientras que mi Mi PC y mi Máquina Virtual se utilizaron  2,000,000,000 de pasos.
+
+Como se puede ver en la tabla e imagen, con pocos threads fue subiendo el tiempo pero se fue reduciendo y estabilizando el tiempo entre los 3.9 y 4.1 segundos cuando los threads eran entre los 275 y 300 por lo que trabajar entre este rango de hilos serían buenos para trabajar con Mi PC mientras que en la Máquina Virtual se puede ver casi el mismo comportamiento con Mi PC pero con mayor cantidad de tiempo, tomando en cuenta los datos se puede ver que sería bueno trabajar con 75 threads con la Máquina Virtual. Esta variación de tiempo con diferentes hilos puede ser por la velocidad del procesador o la cantidad de memoria RAM, es decir, en este caso es más rápido Mi PC en comparación de la Máquina Virtual. En cuanto a los tiempos de Fer son menores que ambas máquinas pero utiliza menos números de pasos por lo que se pueden modificar todavía los tiempos.
 
 ## Actividad 1.5
 Los hilos o threads, en los sistemas operativos, son una secuencia de ejecuciones de tareas encadenadas muy pequeñas. Con ello, permite realizar varias tareas a la vez ya que comparten recursos como el espacio de memoria, etc.
@@ -199,21 +203,23 @@ Para el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/A
 
 Para esta sección se utilizó el [código](https://github.com/anthonyibrail/Multiprocesadores/blob/main/Act%201.5/act1_5_DD.c) que utiliza la lecto-escritura para comparar los tiempos de diferentes operaciones matemáticas que se pueden ver en la siguiente tabla.
 
-|Función matemática | Máquina Virtual | Mi PC |
-| -- | :--: | :--: |
-|Potencia^2 | 0.318341s | 0.330s |
-|Exponencial | 0.309918s | 0.331s |
-|Seno | 0.312136s | 0.315s |
-|Coseno | 0.312169s | 0.327s |
+| Función matemática | Máquina Virtual | Mi PC | Tiempo (segundos) Fer PC | 
+| ------------------ | :-------------: | :---: | :----------------------: |
+|Potencia^2 | 0.318341s | 0.330s | 0.327s |
+|Exponencial | 0.309918s | 0.331s | 0.256s |
+|Seno | 0.312136s | 0.315s | 0.223s |
+|Coseno | 0.312169s | 0.327s | 0.196s |
 |Tangente | 0.317564s | 0.325s |
 |Arcoseno | 0.312642s | 0.321s |
 |Arcocoseno | 0.232288s | 0.331s |
 |Arcotangente | 0.314400s | 0.316s |
-|Raíz Cuadrada | 0.220334s | 0.325s |
+|Raíz Cuadrada | 0.220334s | 0.325s | 0.13 |
 
-![image](https://user-images.githubusercontent.com/75114333/202033947-ec4e50a2-f202-43ab-b665-98ffbfd6eb39.png)
+![image](https://user-images.githubusercontent.com/75114333/203234289-24c9b3cb-64a2-45ec-b185-17a748ba6831.png)
 
-Como se puede observar con en la tabla junto a la gráfica, la Máquina Virtual tuvo un mejor rendimiento que Mi PC y esto puede variar ya sea por la compilación del Sistema Operativo que puede ser lo más probable dado que Mi PC tiene mejores prestaciones en cuanto a procesador, núcleos y RAM.
+**Nota:** Fer trabajó con 2,500,000 y yo con 100,000 número de pasos, pero ambos con 6 threads.
+
+Como se puede observar con en la tabla junto a la gráfica, la Máquina Virtual tuvo un mejor rendimiento que Mi PC y esto puede variar ya sea por la compilación del Sistema Operativo que puede ser lo más probable dado que Mi PC tiene mejores prestaciones en cuanto a procesador, núcleos y RAM. Mientras que la compu de Fer tuvo mejor rendimiento aún con mayor número de pasos ya que fue menor el tiempo de ejecución.
 
 ## Actividad 2.1
 Usando  los siguientes [códigos e imágenes](https://github.com/anthonyibrail/Multiprocesadores/tree/main/Act%202.1), se procesarán dichas imágenes en formato ```.bmp``` para cambiar su color a escala de grises, rojo, azul y verde con formatos de pixelaje pequeños y grandes. Se utiliza la librería de **OpenMP**, también se utiliza ```#pragma omp parallel``` y ```#pragma omp sections``` para la paralelización de la tarea.
