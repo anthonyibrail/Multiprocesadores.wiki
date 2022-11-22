@@ -299,6 +299,20 @@ Para corroborar que se crearon las imágenes se vuelve a ejecutar ```ls``` para 
 
 ![image](https://user-images.githubusercontent.com/75114333/203224652-49364f35-f828-4492-a633-ddea11fb3e85.png)
 
-Los GIFS creados se pueden ver [aquí](https://github.com/anthonyibrail/Multiprocesadores/wiki/Actividad-2.2#gifs).
+Ya que se tienen los archivos creados se proceden a su descarga para realizar los GIFS:
+
+![image](https://user-images.githubusercontent.com/75114333/203228198-1f4b8dab-8b53-4a10-ba7d-854d90a049b1.png)
+
+Los GIFS creados son los siguientes:
+
+![1](https://user-images.githubusercontent.com/75114333/199834557-75ffd335-1474-4977-a19d-59fd0dc8f6f0.gif)
+
+![2](https://user-images.githubusercontent.com/75114333/199834593-5f615ac5-a1fb-478a-ab84-c7db840e491c.gif)
+
+![3](https://user-images.githubusercontent.com/75114333/199834619-c69928a7-58f6-4aca-8e77-16b504d0b11e.gif)
+
+![4](https://user-images.githubusercontent.com/75114333/199834642-78685973-f94d-4de3-bab8-27f0df2f3e98.gif)
+
+![5](https://user-images.githubusercontent.com/75114333/199834659-7d150620-8ee9-4ad4-b0a0-432acd953b20.gif)
 
 En esta ocasión Mi PC fue más rápida para procesar las imágenes para aplicar el desenfoque, esta vez puede que haya influido la memoria RAM y los núcleos para la creación de más imágenes, dado que en la actividad anterior eran 4 imágenes creadas por cada BMP, en este caso fueron 19 y por ello puede por las mejoras en comparación a la Máquina Virtual haya sido más rápido Mi PC.
